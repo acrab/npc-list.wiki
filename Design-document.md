@@ -25,3 +25,9 @@ An NPC is a set of data relating to a single character in the game.
 - Tags (multiple, defined list, for faster lookup)
 NPCs should be searchable by any of these fields.
 
+## Tags
+A tag is a user-defined string. They can be associated with one or more NPCs, and NPCs can have any number of tags.
+
+## Location
+A location is a special case of Tag.
+Potential for hierarchical behaviour/other special treatment (e.g. Region->City->District->Building)
